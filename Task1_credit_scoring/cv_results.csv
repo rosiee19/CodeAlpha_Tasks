@@ -1,0 +1,5 @@
+Model,CV ROC-AUC mean,CV ROC-AUC std
+Logistic Regression,0.8559,0.0047
+Decision Tree,0.8493,0.003
+Random Forest,0.8617,0.0024
+HistGradientBoosting,0.8631,0.003

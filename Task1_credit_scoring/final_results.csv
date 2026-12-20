@@ -1,0 +1,5 @@
+,Precision,Recall,F1-Score,ROC-AUC,Avg Precision,Threshold
+HistGradientBoosting,0.377,0.505,0.432,0.865,0.393,0.76
+Random Forest,0.384,0.473,0.424,0.862,0.386,0.737
+Logistic Regression,0.391,0.458,0.422,0.858,0.381,0.811
+Decision Tree,0.356,0.512,0.42,0.85,0.349,0.757
