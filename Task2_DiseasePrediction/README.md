@@ -93,11 +93,11 @@ Evaluated on a held-out test set of 114 samples:
 
 | Confusion Matrix | ROC Curves |
 |---|---|
-| ![Confusion Matrix](images/YOUR_CONFUSION_IMAGE.png) | ![ROC Curve](images/YOUR_ROC_IMAGE.png) |
+| ![Confusion Matrix](confusion_matrix.png) | ![ROC Curve](roc_curve.png) |
 
 | Feature Importance | Correlation Heatmap |
 |---|---|
-| ![Feature Importance](images/YOUR_FEATURE_IMAGE.png) | ![Heatmap](images/YOUR_HEATMAP_IMAGE.png) |
+| ![Feature Importance](feature_importance.png) | ![Heatmap](heatmap.png) |
 
 ## 🔮 Future Enhancements
 
