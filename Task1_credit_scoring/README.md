@@ -111,18 +111,14 @@ Final results on an **untouched test set**, using a decision threshold tuned on 
 ---
 
 ## 📸 Screenshots & Output
-<!-- Save your graphs from Colab into an "images" folder and use the names below -->
 
 | ROC & Precision-Recall Curves | Feature Importance |
 |---|---|
-| ![ROC](images/roc_pr_curves.png) | ![Importance](images/feature_importance.png) |
+| ![ROC](roc_pr_curves.png) | ![Importance](feature_importance.png) |
 
 | Confusion Matrices | Correlation Heatmap |
 |---|---|
-| ![CM](images/confusion_matrices.png) | ![Heatmap](images/correlation_heatmap.png) |
-
----
-
+| ![CM](confusion_matrices.png) | ![Heatmap](correlation_heatmap.png) |
 ## 🔮 Future Enhancements
 - 🚀 Try XGBoost / LightGBM
 - 🧪 Test SMOTE or other resampling methods
