@@ -91,15 +91,13 @@ Evaluated on a held-out test set of 114 samples:
 
 ## 📸 Screenshots & Output
 
-<!-- Add your own screenshots from Colab after running the notebook -->
-
 | Confusion Matrix | ROC Curves |
 |---|---|
-| ![Confusion Matrix](images/confusion_matrix.png) | ![ROC Curve](images/roc_curve.png) |
+| ![Confusion Matrix](images/YOUR_CONFUSION_IMAGE.png) | ![ROC Curve](images/YOUR_ROC_IMAGE.png) |
 
 | Feature Importance | Correlation Heatmap |
 |---|---|
-| ![Feature Importance](images/feature_importance.png) | ![Heatmap](images/heatmap.png) |
+| ![Feature Importance](images/YOUR_FEATURE_IMAGE.png) | ![Heatmap](images/YOUR_HEATMAP_IMAGE.png) |
 
 ## 🔮 Future Enhancements
 
