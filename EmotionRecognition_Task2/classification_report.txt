@@ -1,0 +1,16 @@
+Test accuracy (unseen actors): 0.5792
+
+              precision    recall  f1-score   support
+
+     neutral       0.42      0.62      0.50        16
+        calm       0.76      0.91      0.83        32
+       happy       0.31      0.31      0.31        32
+         sad       0.48      0.44      0.46        32
+       angry       0.60      0.78      0.68        32
+     fearful       0.46      0.41      0.43        32
+     disgust       0.68      0.41      0.51        32
+   surprised       0.89      0.78      0.83        32
+
+    accuracy                           0.58       240
+   macro avg       0.58      0.58      0.57       240
+weighted avg       0.59      0.58      0.57       240
