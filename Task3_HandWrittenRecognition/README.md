@@ -128,17 +128,16 @@ Running the notebook produces these files:
 | `handwritten_cnn_model.keras` | Trained model for reuse |
 
 ### Sample Images
-![Sample Images](results/01_sample_images.png)
+![Sample Images](01_sample_images.png)
 
 ### Training Curves
-![Training Curves](results/02_training_curves.png)
+![Training Curves](02_training_curves.png)
 
 ### Confusion Matrix
-![Confusion Matrix](results/03_confusion_matrix.png)
+![Confusion Matrix](03_confusion_matrix.png)
 
 ### Predictions
-![Predictions](results/04_predictions.png)
-
+![Predictions](04_predictions.png)
 ---
 
 ## 📁 Project Structure
