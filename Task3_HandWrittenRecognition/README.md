@@ -127,8 +127,17 @@ Running the notebook produces these files:
 | `classification_report.txt` | Test accuracy and per-class metrics |
 | `handwritten_cnn_model.keras` | Trained model for reuse |
 
-> 💡 Tip: add your own images to a `results/` folder and embed them here, for example:
-> `![Confusion Matrix](results/03_confusion_matrix.png)`
+### Sample Images
+![Sample Images](results/01_sample_images.png)
+
+### Training Curves
+![Training Curves](results/02_training_curves.png)
+
+### Confusion Matrix
+![Confusion Matrix](results/03_confusion_matrix.png)
+
+### Predictions
+![Predictions](results/04_predictions.png)
 
 ---
 
